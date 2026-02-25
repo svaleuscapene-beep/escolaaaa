@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognito Connect | Sistema Escolar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        
+        body { font-family: 'Poppins', sans-serif; background-color: #f8fafc; }
+        .sidebar-gradient { background: linear-gradient(180deg,#0fabd1) }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <div class="flex h-screen overflow-hidden">
+        <aside class="w-64 sidebar-gradient text-white hidden md:flex flex-col">
+            <div class="p-6 text-center">
+                <div class="bg-white p-3 rounded-xl inline-block mb-2">
+                    <i class="fas fa-graduation-cap text-blue-800 text-3xl"></i>
+                </div>
+                <h1 class="text-xl font-bold tracking-wider">Cognito<spanclass="text-yellow-400">Connect</span></h1>
+                <p class="text-xs opacity-70">Portal do Aluno</p>
+            </div>
+            
+            <nav class="mt-6 flex-1 px-4">
+                <a href="#" class="flex items-center p-3 mb-2 bg-blue-700 rounded-lg"><i class="fas fa-home mr-3"></i> Início</a>
+                <a href="#" class="flex items-center p-3 mb-2 hover:bg-blue-600 rounded-lg transition"><i class="fas fa-book-open mr-3"></i> Notas e Resultados</a>
+                <a href="#" class="flex items-center p-3 mb-2 hover:bg-blue-600 rounded-lg transition"><i class="fas fa-calendar-alt mr-3"></i> Calendário</a>
+                <a href="#" class="flex items-center p-3 mb-2 hover:bg-blue-600 rounded-lg transition"><i class="fas fa-file-invoice-dollar mr-3"></i> Propinas</a>
+                <a href="#" class="flex items-center p-3 mb-2 hover:bg-blue-600 rounded-lg transition"><i class="fas fa-bullhorn mr-3"></i> Avisos</a>
+            </nav>
+
+            <div class="p-4 border-t border-blue-500">
+                <button class="w-full bg-red-500 py-2 rounded-lg hover:bg-red-600 transition">Sair</button>
+            </div>
+        </aside>
+
+        <main class="flex-1 overflow-y-auto">
+            <header class="bg-white shadow-sm p-4 flex justify-between items-center px-8">
+                <h2 class="text-gray-700 font-semibold md:text-xl text-sm">Bem-vindo, <span class="text-blue-700">Stef&aacute;nia Valeusca Pene</span> (11ª Classe)</h2>
+                <div class="flex items-center gap-4">
+                    <i class="fas fa-bell text-gray-400 cursor-pointer"></i>
+                    <img src="https://ui-avatars.com/api/?name=Stef&aacute;nia+Valeusca+ Pene &background=1e3a8a&color=fff" class="w-10 h-10 rounded-full border-2 border-blue-100" alt="Foto Aluno">
+                </div>
+            </header>
+
+            <div class="p-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-blue-500 card-hover">
+                        <p class="text-gray-500 text-sm">Média Geral</p>
+                        <h3 class="text-2xl font-bold text-gray-800">16.5 Valores</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-green-500 card-hover">
+                        <p class="text-gray-500 text-sm">Assiduidade</p>
+                        <h3 class="text-2xl font-bold text-gray-800">94%</h3>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border-l-4 border-yellow-500 card-hover">
+                        <p class="text-gray-500 text-sm">Próxima Prova</p>
+                        <h3 class="text-2xl font-bold text-gray-800">Matemática (09/01/2026)</h3>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="font-bold text-gray-700">Últimos Resultados</h3>
+                            <button class="text-blue-600 text-sm font-semibold">Ver todos</button>
+                        </div>
+                        <table class="w-full text-left">
+                            <tr class="border-b text-gray-400 text-sm">
+                                <th class="pb-3">Disciplina</th>
+                                <th class="pb-3">Avalia&ccedil;&otilde;es
+                            ;</th>
+                                <th class="pb-3 text-right">Notas</th>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-3 font-medium">Português</td>
+                                <td class="text-sm text-gray-500">Teste 1</td>
+                                <td class="text-right font-bold text-green-600">17</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-3 font-medium">Física</td>
+                                <td class="text-sm text-gray-500">Trabalho</td>
+                                <td class="text-right font-bold text-blue-600">14</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 font-medium">Química</td>
+                                <td class="text-sm text-gray-500">Teste 1</td>
+                                <td class="text-right font-bold text-red-500">09</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm">
+                        <h3 class="font-bold text-gray-700 mb-6">Mural de Avisos</h3>
+                        <div class="space-y-4">
+                            <div class="flex gap-4 p-3 bg-blue-50 rounded-lg border-l-4 border-blue-400">
+                                <i class="fas fa-info-circle text-blue-500 mt-1"></i>
+                                <div>
+                                    <h4 class="text-sm font-bold text-blue-900">Reunião de Pais</h4>
+                                    <p class="text-xs text-blue-700">Sábado às 09h no campo da escola.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4 p-3 bg-yellow-50 rounded-lg border-l-4 border-yellow-400">
+                                <i class="fas fa-exclamation-triangle text-yellow-500 mt-1"></i>
+                                <div>
+                                    <h4 class="text-sm font-bold text-yellow-900">Feriado Nacional</h4>
+                                    <p class="text-xs text-yellow-700">Não haverá aulas na próxima segunda-feira.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
